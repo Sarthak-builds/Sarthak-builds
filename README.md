@@ -12,6 +12,7 @@ I'm a final-year Computer Science student who likes to **build, break, understan
 Selected work:
 
 - **[SarthLLM](https://github.com/Sarthak-builds/sarthLLM)**: a 124M-parameter GPT-2-style model built from scratch in PyTorch and pretrained on 995M tokens, with published results, including what did not work.
+- **[ExcelRAG](https://github.com/Sarthak-builds/ExcelRAG)**: answers questions about Indian business spreadsheets with cited rows, using hybrid search, guarded text-to-SQL and a labelled eval harness.
 - **[ClipCap](https://github.com/Sarthak-builds/clipcap)** (in progress): turns long videos into captioned vertical clips for Hinglish, with an MCP server and caption edits you approve.
 
 I also build web, backend and mobile apps.
