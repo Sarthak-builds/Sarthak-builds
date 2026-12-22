@@ -5,13 +5,16 @@
 
 # Hey, I'm Sarthak Shiroty.
 
-**Full-Stack & App Developer · Learning AI from scratch**
+**AI Engineer · Evals, retrieval and LLM apps**
 
-I'm a Computer Science engineer who likes to **build, break, understand, and ship**.
+I'm a final-year Computer Science student who likes to **build, break, understand, and ship**.
 
-Currently, I'm going deep into **AI** from Machine Learning fundamentals to **Deep Learning, Neural Networks, PyTorch, and AI Engineering**.
+Selected work:
 
-I build across the stack, from web and backend systems to mobile applications, while gradually moving deeper into intelligent software.
+- **[SarthLLM](https://github.com/Sarthak-builds/sarthLLM)**: a 124M-parameter GPT-2-style model built from scratch in PyTorch and pretrained on 995M tokens, with published results, including what did not work.
+- **[ClipCap](https://github.com/Sarthak-builds/clipcap)** (in progress): turns long videos into captioned vertical clips for Hinglish, with an MCP server and caption edits you approve.
+
+I also build web, backend and mobile apps.
 
 <br>
 
